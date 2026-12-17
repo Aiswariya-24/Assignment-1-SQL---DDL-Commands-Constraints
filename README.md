@@ -16,6 +16,6 @@ In this assignment, I created the database and tables to explore SQL DDL command
 
 ## Recreating the Database with Constraints
 1. Recreated the `Employee` database.
-2. Recreated the `Departments` table with `PRIMARY KEY`, `UNIQUE`, and `NOT NULL` constraints on `department_id`, along with `UNIQUE` and `NOT NULL` constraints on `department_name`.
-3. Recreated the `Location` table with `AUTO_INCREMENT`, `PRIMARY KEY`, and `UNIQUE` constraints on `location_id`, and `NOT NULL` and `UNIQUE` constraints on `location`.
-4. Recreated the `Employees` table with a `UNIQUE` constraint on `employee_id`, a `NOT NULL` constraint on `employee_name`, `ENUM('M', 'F')` on `gender`, a `CHECK (age >= 18)` constraint on `age`, and a `DEFAULT (CURRENT_DATE())` constraint on `hire_date`. It also includes `designation` and `salary` without extra constraints, as well as `FOREIGN KEY` constraints on `department_id` and `location_id` that reference `department_id` in the `Departments` table and `location_id` in the `Location` table.
+2. Recreated the `Departments` table with `PRIMARY KEY` constraints on `department_id`, along with `UNIQUE` and `NOT NULL` constraints on `department_name`.
+3. Recreated the `Location` table with `AUTO_INCREMENT`, `PRIMARY KEY constraints on `location_id`, and `NOT NULL` and `UNIQUE` constraints on `location`.
+4. Recreated the `Employees` table with a PRIMARY KEY` constraints on `employee_id`, a `NOT NULL` constraint on `employee_name`, `ENUM('M', 'F')` on `gender`, a `CHECK (age >= 18)` constraint on `age`, and a `DEFAULT (CURRENT_DATE())` constraint on `hire_date`. It also includes `designation` and `salary` without extra constraints, as well as `FOREIGN KEY` constraints on `department_id` and `location_id` that reference `department_id` in the `Departments` table and `location_id` in the `Location` table.
